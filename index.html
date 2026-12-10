@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xưởng Minh Bạch · dùng thử</title>
+<meta name="description" content="Phần mềm miễn phí, mã nguồn mở quản lý sản xuất theo lô và truy xuất nguồn gốc cho xưởng thực phẩm, đồ uống nhỏ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="app">
+<aside class="side">
+  <div class="brand">
+    <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="var(--pri)"/><path d="M8 27V15l7 5V15l7 5V11h8v16z" fill="#fff"/><circle cx="26" cy="15" r="2" fill="var(--acc)"/></svg>
+    <div><b>Xưởng Minh Bạch</b><span>Sổ lô · truy xuất · sản xuất</span></div>
+  </div>
+  <nav class="nav" id="nav"></nav>
+  <p class="ver"></p>
+</aside>
+<main id="view" aria-live="polite"><p class="mute">Đang tải…</p></main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/store-local.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
